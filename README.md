@@ -1,0 +1,1 @@
+# rs-campaigns-assets-manager
